@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="组件库截图占位图">
+  <defs>
+    <linearGradient id="a3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8b5cf6" />
+      <stop offset="55%" stop-color="#ec4899" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+    <radialGradient id="g3" cx="50%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#ec4899" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="500" fill="#0a0a0a" />
+  <rect width="800" height="500" fill="url(#g3)" />
+
+  <rect x="40" y="36" width="120" height="12" rx="6" fill="#ffffff" opacity="0.85" />
+  <rect x="40" y="62" width="220" height="8" rx="4" fill="#2e2e2e" />
+
+  <!-- 组件卡片网格 -->
+  <rect x="40" y="110" width="226" height="150" rx="14" fill="#131315" stroke="#232323" />
+  <rect x="66" y="138" width="70" height="12" rx="6" fill="url(#a3)" />
+  <rect x="66" y="166" width="150" height="8" rx="4" fill="#303030" />
+  <rect x="66" y="186" width="120" height="8" rx="4" fill="#262626" />
+  <rect x="66" y="214" width="86" height="24" rx="12" fill="url(#a3)" opacity="0.9" />
+
+  <rect x="286" y="110" width="226" height="150" rx="14" fill="#131315" stroke="#232323" />
+  <rect x="312" y="138" width="60" height="12" rx="6" fill="#3a3a3a" />
+  <circle cx="330" cy="200" r="18" fill="url(#a3)" opacity="0.8" />
+  <rect x="362" y="192" width="100" height="8" rx="4" fill="#303030" />
+  <rect x="362" y="210" width="70" height="8" rx="4" fill="#262626" />
+
+  <rect x="532" y="110" width="228" height="150" rx="14" fill="#131315" stroke="#232323" />
+  <rect x="558" y="138" width="80" height="10" rx="5" fill="#2c2c2c" />
+  <rect x="558" y="166" width="176" height="34" rx="8" fill="#0a0a0a" stroke="url(#a3)" />
+  <rect x="558" y="214" width="176" height="24" rx="12" fill="#1d1d1d" />
+
+  <!-- 底部标签 -->
+  <rect x="40" y="292" width="64" height="22" rx="11" fill="#141416" stroke="#2a2a2a" />
+  <rect x="114" y="292" width="84" height="22" rx="11" fill="#141416" stroke="#2a2a2a" />
+  <rect x="208" y="292" width="72" height="22" rx="11" fill="#141416" stroke="#2a2a2a" />
+  <rect x="290" y="292" width="96" height="22" rx="11" fill="#141416" stroke="#2a2a2a" />
+
+  <rect x="40" y="350" width="720" height="1" fill="#1f1f1f" />
+  <rect x="40" y="380" width="240" height="10" rx="5" fill="#232323" />
+  <rect x="40" y="402" width="180" height="10" rx="5" fill="#1b1b1b" />
+</svg>
