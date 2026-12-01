@@ -6,20 +6,28 @@ interface HeroProps {
   /** 顶部小标题，例如 Index / 作品索引 */
   eyebrow?: string
   /** 大标题，可用 <span className="text-gradient"> 包裹需要强调的部分 */
-  title: ReactNode
+  title?: ReactNode
   /** 一两句话的简介 */
-  description: string
+  description?: string
   /** 头像地址，默认使用占位图 */
   avatarSrc?: string
   /** 头像替代文本，便于无障碍与 SEO */
   avatarAlt?: string
 }
 
+/** 默认文案：需要自定义时通过 props 覆盖 */
+const defaultTitle = (
+  <>
+    把写下的东西，
+    <span className="whitespace-nowrap text-gradient">放在这里</span>。
+  </>
+)
+
 /** 首页 Hero：大标题 + 简介 + 头像，深色主题 + 渐变色强调 */
 export default function Hero({
-  eyebrow,
-  title,
-  description,
+  eyebrow = 'Index / 作品集',
+  title = defaultTitle,
+  description = '你好，我是一名文字创作者。这里收录我的故事、片段，以及一些还没有结尾的想法。',
   avatarSrc = defaultAvatar,
   avatarAlt = '个人头像',
 }: HeroProps) {
